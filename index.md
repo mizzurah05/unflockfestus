@@ -155,8 +155,8 @@
       <label for="position" class="mwc-label">Position Applied For *</label>
       <select id="position" name="position" required class="mwc-input">
         <option value="" disabled selected>Select a position</option>
-        <option value="Community Organizer - St. Louis">Community Organizer - St. Louis</option>
-        <option value="Community Organizer - Kansas City">Community Organizer - Kansas City</option>
+        <option value="Community Organizer-St. Louis">Community Organizer - St. Louis</option>
+        <option value="Community Organizer-Kansas City">Community Organizer - Kansas City</option>
       </select>
     </div>
 
