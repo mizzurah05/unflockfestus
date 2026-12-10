@@ -1,4 +1,10 @@
 <style>
+  /* Hide the default GitHub Pages theme "View on GitHub" button */
+  .page-header a.btn,
+  a.btn[href*="github.com"] {
+    display: none !important;
+  }
+
   .mwc-app-wrap {
     max-width: 720px;
     margin: 2rem auto;
@@ -149,7 +155,8 @@
       <label for="position" class="mwc-label">Position Applied For *</label>
       <select id="position" name="position" required class="mwc-input">
         <option value="" disabled selected>Select a position</option>
-        <option value="Test Position">Test Position</option>
+        <option value="Community Organizer - St. Louis">Community Organizer - St. Louis</option>
+        <option value="Community Organizer - Kansas City">Community Organizer - Kansas City</option>
       </select>
     </div>
 
