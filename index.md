@@ -185,7 +185,7 @@
 
 <script>
 (function () {
-  const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyMJScdedHPwc-vsZUFBwPSlRHnEc3AAI6dplcQWtyJcVbHrumqYt4Zy3OYbAw03IYeIQ/exec";
+  const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxuXw8TNSa_sRU77xN7NzuCRaByKdOepBGQyCK9rt-BebVyXH3f1cbnFVf02GcaeMN3IQ/exec";
   const form = document.getElementById("jobAppForm");
   const dropZone = document.getElementById("dropZone");
   const fileInput = document.getElementById("attachments");
